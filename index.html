@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: blue; padding: 20px;color: greenyellow;}
+     h1{color:gold;margin-bottom:5px;}
+     p{ color: aquamarine;margin-top: 5px;}
+     .flex-box{
+        display: flex;
+        background: skyblue;
+        border-radius: 8px;
+        padding: 15px;
+        gap: 12px;
+     }
+     .item{
+        background: linear-gradient(136deg,blue,grey);
+        color: aliceblue;
+        padding: 15px 22px;
+        border-radius: 6px;
+        font-weight: bold;
+     }
+     .row-between{ flex-direction: row; justify-content: space-between;}
+     .row-center{ flex-direction: row; justify-content: center;}
+     .col-stack{ flex-direction: column; width: 280px;}
+    </style> h1{color:gold;margin-bottom:5px;}
+   
+</head>
+<body>
+    <h1>Week-1 Example 1 Flex direction & Justify Content</h1>
+    <p><sub>Control the direction items flow and how extra horizental space is distrrubututed
+    </sub></p>
+    <p>1.Justify Contentspace between Horizental </p>
+   
+    
+<p>Justify content : center (horizental)</p>
+ <div class="flex-box row-center">
+        <div class="item">home</div>
+         <div class="item">COURSE</div>
+          <div class="item">Contacts</div>
+    </div>
+    <p>3.Flex direction Colum  (vertical stack)</p>
+    <div class="flex-box col-stack">
+        <div class="item">Step1</div>
+         <div class="item">Step2</div>
+          <div class="item">Step3</div>
+    </div>
+</body>
+</html>
